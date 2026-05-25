@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "paymentpave",
+        "uuid": 1876428,
+        "checksum": "626a9t"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
